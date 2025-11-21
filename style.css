@@ -1,0 +1,577 @@
+@import url('https://fonts.googleapis.com/css2?family=Alkatra:wght@400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Sedgwick+Ave+Display&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+}
+
+.main {
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0,0,0,.3), rgba(0,0,0,.3));
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 0 5rem;
+}
+
+.bgvideo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -3;
+}
+
+nav {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 2rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+}
+
+nav .logo {
+    color: wheat;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 0.3rem 0.6rem;
+    transition: 0.3s;
+}
+
+nav ul {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: rgba(239, 131, 194, 0.6);
+    font-size: 1.2rem;
+    padding: 0.3rem 0.5rem;
+    border: 1px solid rgba(255,255,255,0.7);
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--primary-color-dark);
+    background-color: rgba(255,255,255,0.8);
+}
+
+.content {
+    text-align: center;
+    color: var(--text-light);
+    font-size: 35px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.content h1 {
+    font-family: "Sedgwick Ave Display", cursive;
+    font-size: 9rem;
+    color: #c7edfa;
+}
+
+.content h1 span {
+    font-size: 4rem;
+    color: var(--primary-color);
+}
+
+.content p {
+    font-family: "Alkatra", cursive;
+    font-size: 1.5rem;
+    color: #c7edfa;
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 5px;
+    animation: fadeInUp 1s ease forwards;
+    animation-delay: 0.5s;
+    transition: 0.3s;
+}
+
+.gallery {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.gallery h2 {
+    font-size: 4rem;
+    margin-bottom: 40px;
+    color: #0ea5e9;
+    font-weight: 700;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery-item {
+    background-color: #c7edfa;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.gallery-item:hover {
+    transform: scale(1.03);
+}
+
+.caption {
+    margin: 10px;
+    font-weight: bold;
+    color: #536268;
+}
+
+footer {
+    background: linear-gradient(90deg, #0ea5e9, #3b82f6);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    font-family: Arial, sans-serif;
+}
+
+footer p { margin: 5px 0; }
+
+footer a {
+    color: white;
+    text-decoration: underline;
+}
+
+footer a:hover {
+    color: #ffd700;
+}
+
+.social-icons {
+    margin-top: 10px;
+}
+
+.social-icons a {
+    margin: 0 8px;
+    display: inline-block;
+    transition: transform 0.3s;
+}
+
+.social-icons a:hover {
+    transform: scale(1.2);
+}
+
+.intro {
+    text-align: center;
+    color: #e0e1f9;
+
+}
+
+.intro h2 {
+    font-size: 4rem;
+    color: #493cfa;
+    font-family: 'Times New Roman', Times, serif;
+}
+.intro p {
+    color:white;
+    line-height: 1.8rem;
+    max-width: 98%;
+    margin: 0 auto;
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+.History-page-header {
+    position: relative;
+    padding: 120px 10%;
+    text-align: center;
+    border-radius: 0 0 35px 35px;
+    animation: gradientMove 6s ease infinite;
+    color: rgb(226, 225, 246);
+    margin-bottom: 60px;
+    overflow: hidden;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.25);
+    font-size: 70px;
+    background-image: url("Media/lake.jpg");
+    background-size: cover;        
+    background-repeat: no-repeat;  
+    background-position: center;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.history {
+    padding: 40px 10%;
+    background-image: url("Media/paraw.jpg");
+    background-size: cover;        
+    background-repeat: no-repeat;  
+    background-position: center;
+}
+
+.history h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #58fa2b;
+}
+
+.brief-history {
+    background: #ffffff;
+    padding: 35px 40px;
+    border-radius: 22px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    margin-bottom: 45px;
+    line-height: 1.8;
+    font-size: 18px;
+    color: #333;
+    border-left: 6px solid #0ea5e9;
+    transition: 0.3s ease;
+}
+
+.brief-history:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.category {
+    background: #ffffff;
+    padding: 30px 35px;
+    border-radius: 22px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+    margin-bottom: 35px;
+    border-left: 6px solid #f52424;
+}
+
+.category:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 26px rgba(0,0,0,0.15);
+}
+
+.category h3 {
+    font-size: 26px;
+    color: #f52424;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+    font-weight: bold;
+}
+
+.category h4 {
+    font-size: 22px;
+    color: #f13cc7;
+    margin-bottom: 12px;
+    letter-spacing: 0.3px;
+}
+
+.category ul {
+    margin-top: 10px;
+    padding-left: 0;
+    list-style: none;
+}
+
+.category ul li {
+    padding: 8px 0;
+    color: #444;
+    font-size: 17px;
+    display: flex;
+    align-items: center;
+}
+
+.category ul li::before {
+    content: "•";
+    color: #0ea5e9;
+    font-weight: bold;
+    margin-right: 10px;
+    font-size: 22px;
+}
+
+.trip-page-header {
+    position: relative;
+    padding: 120px 10%;
+    text-align: center;
+    border-radius: 0 0 35px 35px;
+    animation: gradientMove 6s ease infinite;
+    color: rgb(45, 43, 83);
+    margin-bottom: 60px;
+    overflow: hidden;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.25);
+    font-size: 70px;
+   background-color: #e2e9f4df;
+}
+.trip-page-header p {
+    font-size: 50%;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.travel-guide {
+    padding: 50px 10%;
+    background-image: url("Media/whitebeach.jpg");
+    background-size: cover;        
+    background-repeat: no-repeat;  
+    background-position: center;
+}
+
+.travel-guide h2 {
+    font-size: 3rem;
+    color: #0c0d0e;
+    font-weight: 700;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+.itinerary-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ecf5f5;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.itinerary-table th {
+    background: #f5fcff;
+    color: white;
+    padding: 15px;
+    font-size: 1.2rem;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.itinerary-table td {
+    padding: 20px;
+    font-size: 1.1rem;
+    color: #536268;
+    text-align: center;
+    vertical-align: top;
+}
+
+.travel-tips ul,
+.packing ul {
+    background: #f3e2ea;
+    padding: 20px 30px;
+    border-radius: 10px;
+    line-height: 2;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-bottom: 50px;
+    margin-top: 30px;
+}
+
+.contact-form {
+    background: #e8f8ff;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    max-width: 600px;
+    margin: 0 auto;   
+}
+
+.contact-form label {
+    display: block;         
+    margin-bottom: 6px;      
+    font-weight: 600;
+    color: #0ea5e9;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;           
+    padding: 12px;
+    border: 1px solid #b5d9e6;
+    border-radius: 6px;
+    font-size: 1rem;
+    margin-bottom: 20px;   
+    box-sizing: content-box;  
+}
+
+.send-btn {
+    width: 150px;
+    padding: 12px;
+    margin: 10px auto 0 auto;
+    display: block;
+    background: #0ea5e9;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.send-btn:hover {
+    background: #3b82f6;
+    transform: scale(1.05);
+}
+.destinations-page .page-header {
+    background-color: #4be4f5;
+    color: white;
+    border-radius: 0 0 25px 25px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    font-size: 10rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 50px;
+    text-align: center;
+}
+
+.destinations-page .page-header p {
+    font-size: 20px;
+    opacity: 0.9;
+    text-align: center;
+    margin-top: 40px;
+    
+}
+
+.destinations-page .page-header h1 {
+    font-size: 100px;
+    font-weight: 700;
+    padding: 80px 10%;
+    text-align: center;
+
+}
+.destinations-page .destinations {
+    padding: 40px 8%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 35px;
+    
+}
+
+.destinations-page .spot {
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.destinations-page .spot:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+}
+
+.destinations-page .spot h2 {
+    font-size: 26px;
+    color: #0ea5e9;
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+.destinations-page .spot img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+.destinations-page .spot p {
+    font-size: 16px;
+    color: #444;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    font-family: "Alkatra", cursive;
+    font-size: 1.5rem;
+    color: #7a929a;
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 5px;
+    animation: fadeInUp 1s ease forwards;
+    animation-delay: 0.5s;
+    transition: 0.3s;
+}
+
+.activities .page-header {
+    font-size: 9rem;
+    color: #07c0fe;
+    text-align: center;
+    margin-top: 80px;
+    margin-bottom: 0%;
+    padding: 50px;
+     border-radius: 0 0 25px 25px;
+}
+.activities .page-header h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    font-size: 4rem;
+    color: var(--primary-color);
+    font-family: "Sedgwick Ave Display", cursive;
+}
+
+.activities .page-header p {
+    font-size: 18px;
+    opacity: 0.9;
+    font-display: center;
+    margin-inline-start: auto;
+}
+
+.activities .activities {
+    padding: 40px 10%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    background-color: #d5cfcf55;
+}
+
+.activities .activity {
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+    text-align: center;
+}
+
+.activities .activity:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.12);
+}
+
+.activities .activity h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #0ea5e9;
+    margin-bottom: 15px;
+}
+
+.activities .activity img {
+    width: 100%;
+    height: 200px;
+    border-radius: 15px;
+    object-fit: cover;
+    margin-bottom: 15px;
+    box-shadow: 0 3px 8px rgba(98, 84, 84, 0.15);
+
+}
+
+.activities .activity p {
+    font-size: 25px;
+    color: #867777;
+    line-height: 1.6;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.activities .footer {
+    text-align: center;
+    padding: 20px;
+    background: #f1f1f1;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #555;
+}
